@@ -215,6 +215,10 @@ func ranges() {
 	for _, value := range pow2 {
 		fmt.Printf("%d\n", value)
 	}
+
+	for i := range 10 {
+		fmt.Printf("Range on number: iteration %d\n", i)
+	}
 }
 
 func types2() {
