@@ -72,6 +72,7 @@ var exercises = []Exercice{
 	{"HTTP serve counter", interfaces.ServeCounter},
 	{"Goroutines 2", goroutines.Main},
 	{"Web server", webserver.Main},
+	{"Time", Time},
 }
 
 func usage() {
