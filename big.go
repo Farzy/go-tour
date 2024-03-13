@@ -27,11 +27,13 @@ func BigNumbers() {
 	fmt.Printf("Big x (x**y mod 0) binary = %s\n", x.Text(2))
 	fmt.Printf("Big x (x**y mod 0) hex = %s\n", x.Text(16))
 	fmt.Printf("Big x (x**y mod 0) trailing 0 bits = %d\n", x.TrailingZeroBits())
+	fmt.Printf("Big x (x**y mod 0) bitlen = %d\n", x.BitLen())
 
 	var z big.Int
 	z.Exp(big.NewInt(2), big.NewInt(32), nil)
 	fmt.Printf("Big z (2**32) = %s\n", z.String())
 	fmt.Printf("Big z (2**32) binary = %s\n", z.Text(2))
+	fmt.Printf("Big z (2**32) bitlent = %d\n", z.BitLen())
 
 	a := big.NewInt(0b11001100)
 	b := big.NewInt(0b11110000)
