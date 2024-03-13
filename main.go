@@ -73,6 +73,7 @@ var exercises = []Exercice{
 	{"Goroutines 2", goroutines.Main},
 	{"Web server", webserver.Main},
 	{"Time", Time},
+	{"Big numbers", BigNumbers},
 }
 
 func usage() {
